@@ -150,7 +150,7 @@ if VAR == '12':
 <div class="perk"><div><b>1년 무상 A/S</b>디바이스 기준</div><div><b>무료배송</b>5만원 이상 구매 시</div><div><b>매직고데기 증정</b>선착순 100명 · 소진 시 종료</div></div></div>'''
 else:
     dlv = '''<h2>3개월,<br>가볍게 시작.</h2><p class="sub">발송 구성과 해지·환불 조건은 상품 옵션과 공식몰 안내를 따릅니다.</p>
-<div class="price"><p class="l">3개월 구독 패키지</p><p class="v">199,000<small>원</small></p>
+<div class="price"><p class="l">3개월 구독 패키지</p><p class="v"><span class="off">35%</span>129,000<small>원</small></p><p class="o">소비자가 199,000원</p>
 <div class="perk"><div><b>1년 무상 A/S</b>디바이스 기준</div><div><b>무료배송</b>5만원 이상 구매 시</div><div><b>고객센터</b>1800-6825<br>평일 10~17시</div></div></div>'''
 S.append(sec('pad blush', '<p class="ey">Delivery & Price</p>' + dlv))
 # 11 사용법
